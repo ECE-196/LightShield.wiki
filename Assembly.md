@@ -13,15 +13,7 @@ You need:
 
 Then, grab a solder paste syringe, you may need to share with your peers.
 
-# Step 3
-
-Next, use the syringe to carefully deposit solder paste onto the pads of the light shield, and gently place the components on the appropriate pads.
-
-# Step 4
-
-Finally, use a heatgun to melt the solder paste and finish the assembly process.
-
-> Make sure to be steady with the heatgun, and not let the components get too hot, keep your distance, and work with patience.
+Then, go to EnVision to solder the components with the available equipment of your choice (probably a soldering iron).
 
 # Things to Consider
 
