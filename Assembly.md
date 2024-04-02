@@ -13,11 +13,15 @@ You need:
 
 Then, grab a solder paste syringe, you may need to share with your peers.
 
+![alt text](images/LED_orientation.png)
+> Correct LED orientation
+
 Then, go to EnVision to solder the components with the available equipment of your choice (probably a soldering iron).
 
 # Things to Consider
 
 - Which direction should the LEDs point?
+
 - Which side should the pin headers and microphone be placed?
 
 ---
