@@ -18,6 +18,14 @@ Then, grab a solder paste syringe, you may need to share with your peers.
 
 Then, go to EnVision to solder the components with the available equipment of your choice (probably a soldering iron).
 
+:warning: The orientation of the microphone is important!
+
+| Correct | Incorrect |
+| - | - |
+| ![alt text](images/mic_correct.jpg)| ![](images/wrong_mic.jpg) |
+
+
+
 # Things to Consider
 
 - Which direction should the LEDs point?
